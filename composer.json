@@ -4,8 +4,8 @@
   "type": "asgard-module",
   "license": "MIT",
   "require": {
-    "composer/installers": "~1.0",
-    "league/csv": "~7.2.0",
+    "composer/installers": "^2.0",
+    "league/csv": "^9.0",
     "venturecraft/revisionable": "^1.35"
   },
   "require-dev": {
