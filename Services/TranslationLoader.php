@@ -13,8 +13,9 @@ class TranslationLoader extends FileLoader
      */
     public function paths()
     {
+        // Laravel 10+: FileLoader holds an array of $paths instead of a single $path
         return array_merge(
-            [$this->path],
+            $this->paths,
             $this->hints
         );
     }
